@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Donate | Valor Home</title>
+  <link rel="icon" type="image/png" href="/assets/images/icons/favicon.ico" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/navBarHero.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+  <header></header>
+
+  <section class="hero" id="donate-hero">
+    <h1 class="heroTopTitle">Donate</h1>
+    <h1 class="valorHomeHighlight-blue">
+      VALOR HOME
+    </h1>
+    <p>Supporting those who served—your generosity helps us build homes, restore hope, and transform lives.</p>  </section>
+  <div class="main">
+    <div class="donate-container">
+      <div class="donate-info">
+        <h2>Why Donate?</h2>
+        <p>
+          Your donation helps support veterans and their families through essential programs
+          offered by Family & Community Services. Every dollar contributes to providing
+          shelter, counseling, job assistance, and more.
+        </p>
+        <p>
+          Together, we can make a meaningful difference in the lives of those who served our country.
+        </p>
+      </div>
+      <form class="donate-form">
+        <h1>Donate Today</h1>
+        <div class="frequency-toggle">
+          <button type="button" id="one-time" required>One Time</button>
+          <button type="button" id="monthly">Monthly</button>
+        </div>
+
+        <div class="amounts-grid amount-toggle">
+          <input value="1" type="button">
+          <input value="5" type="button">
+          <input value="10" type="button">
+          <input value="20" type="button">
+          <input value="30" type="button">
+          <input value="40" type="button">
+        </div>
+
+        <select id="designation-select" class="designation-select">
+          <option disabled selected>Choose Donation Designation</option>
+          <option value="General Fund">General Fund</option>
+          <option value="Housing Support">Housing Support</option>
+          <option value="Events Sponsorship">Events Sponsorship</option>
+        </select>
+
+        <div class="form-group">
+          <input id="firstName" type="text" placeholder="First Name" required>
+          <input id="lastName" type="text" placeholder="Last Name" required>
+          <input id="email" type="email" placeholder="Email" required>
+          <textarea id="message" placeholder="Message" required></textarea>
+          <button type="submit" class="submit-button" id="submit">Submit</button>
+        </div>
+      </form>
+    </div>
+  </main>
+  <footer></footer>
+  <script src="../assets/js/donate.js"></script>
+  <script src="../assets/js/script.js"></script>
+</body>
+
+</html>
